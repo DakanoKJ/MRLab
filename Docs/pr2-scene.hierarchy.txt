@@ -1,0 +1,7 @@
+Unity 6000.3.7f1
+Scene name=Main path=Assets/Scenes/Main.unity isLoaded=True rootCount=3
+camera=Main Camera pos=(0.00, 2.00, -12.00)
+--- hierarchy ---
+Main Camera active=True pos=(0.00, 2.00, -12.00) components=[Transform Camera AudioListener ]
+Directional Light active=True pos=(0.00, 0.00, 0.00) components=[Transform Light ]
+Cube active=True pos=(0.00, 0.00, 0.00) components=[Transform MeshFilter BoxCollider MeshRenderer ]
